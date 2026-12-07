@@ -45,7 +45,7 @@
         "175.45.176.0/22"
       ],
       "ipv6": [],
-      "query_time": "2026-12-04T00:00:00",
+      "query_time": "2026-12-05T00:00:00",
       "source": "country-resource-list",
       "status": "ok"
     },
@@ -68,7 +68,7 @@
         ],
         "status": "ok",
         "visibility": {
-          "seeing": 324,
+          "seeing": 323,
           "total": 324
         }
       },
@@ -740,7 +740,9 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": []
+        "unanswered": [
+          "MX"
+        ]
       },
       "kp": {
         "records": {
@@ -760,9 +762,8 @@
       },
       "kza.org.kp": {
         "records": {
-          "NS": [
-            "ns1.kza.org.kp",
-            "ns2.kza.org.kp"
+          "A": [
+            "175.45.176.91"
           ],
           "SOA": [
             "ns1.kza.org.kp root.kza.org.kp 2026102315 28800 7200 1209600 3600"
@@ -774,17 +775,13 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "A"
+          "NS"
         ]
       },
       "naenara.com.kp": {
         "records": {
           "A": [
             "175.45.176.91"
-          ],
-          "NS": [
-            "ns1.naenara.com.kp",
-            "ns2.naenara.com.kp"
           ],
           "SOA": [
             "ns1.naenara.com.kp root.naenara.com.kp 2012022310 28800 7200 1209600 3600"
@@ -795,7 +792,8 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "MX"
+          "AAAA",
+          "NS"
         ]
       },
       "ns1.kptc.kp": {
@@ -805,28 +803,30 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "A",
-          "SOA"
+          "A"
         ]
       },
       "ns2.kptc.kp": {
-        "records": {
-          "A": [
-            "175.45.176.16"
-          ]
-        },
+        "records": {},
         "sources": [
           "seed"
         ],
         "status": "NOERROR",
         "unanswered": [
-          "AAAA"
+          "A",
+          "AAAA",
+          "MX",
+          "NS"
         ]
       },
       "portal.net.kp": {
         "records": {
           "A": [
             "175.45.178.170"
+          ],
+          "NS": [
+            "ns1.portal.net.kp",
+            "ns2.portal.net.kp"
           ]
         },
         "sources": [
@@ -835,8 +835,8 @@
         ],
         "status": "NOERROR",
         "unanswered": [
+          "AAAA",
           "MX",
-          "NS",
           "SOA"
         ]
       },
@@ -846,10 +846,6 @@
             "175.45.176.68",
             "175.45.177.8"
           ],
-          "NS": [
-            "ns1.rodong.rep.kp",
-            "ns2.rodong.rep.kp"
-          ],
           "SOA": [
             "ns1.rodong.rep.kp root.rodong.rep.kp 2012022310 28800 7200 1209600 3600"
           ]
@@ -858,7 +854,11 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": []
+        "unanswered": [
+          "AAAA",
+          "MX",
+          "NS"
+        ]
       },
       "smtp.star-co.net.kp": {
         "records": {},
@@ -867,7 +867,7 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "MX"
+          "AAAA"
         ]
       },
       "smtp.star.net.kp": {
@@ -877,8 +877,9 @@
         ],
         "status": "NXDOMAIN",
         "unanswered": [
+          "A",
           "AAAA",
-          "SOA"
+          "NS"
         ]
       },
       "sns.star.net.kp": {
@@ -888,7 +889,9 @@
         ],
         "status": "NXDOMAIN",
         "unanswered": [
-          "SOA"
+          "A",
+          "AAAA",
+          "NS"
         ]
       },
       "star-co.net.kp": {
@@ -901,6 +904,9 @@
           "NS": [
             "ns1.star-co.net.kp",
             "ns2.star-co.net.kp"
+          ],
+          "SOA": [
+            "ns1.star-co.net.kp root.star-co.net.kp 2026112515 28800 7200 1209600 3600"
           ]
         },
         "sources": [
@@ -908,12 +914,14 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "SOA"
-        ]
+        "unanswered": []
       },
       "star.net.kp": {
         "records": {
+          "NS": [
+            "ns1.star.net.kp",
+            "ns2.star.net.kp"
+          ],
           "SOA": [
             "ns1.star.net.kp root.star.net.kp 2026110317 28800 7200 1209600 3600"
           ]
@@ -924,7 +932,7 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "NS"
+          "AAAA"
         ]
       },
       "webmail.star.net.kp": {
@@ -938,7 +946,7 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "MX"
+          "AAAA"
         ]
       },
       "www.portal.net.kp": {
@@ -951,9 +959,7 @@
           "ct"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "NS"
-        ]
+        "unanswered": []
       }
     },
     "resolvers": [
@@ -962,7 +968,7 @@
     ],
     "status": "ok"
   },
-  "generated_at": "2026-12-06T11:50:05Z",
+  "generated_at": "2026-12-07T13:17:11Z",
   "schema": 1,
   "summary": {
     "asns": 1,
