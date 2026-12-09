@@ -7,13 +7,13 @@ Almost nothing about this footprint changes often. According to [Wikipedia](http
 <!-- status:start -->
 | item | value |
 | --- | --- |
-| last run | 2026-12-08 14:21 UTC |
+| last run | 2026-12-09 16:36 UTC |
 | ASNs | 1 |
 | prefixes announced | 4 |
 | certificates in CT | 47 (0 unexpired) |
 | names tracked | 15 |
 | names resolving | 6 |
-| source status | bgp ok, ct ok, dns ok |
+| source status | bgp ok, ct partial, dns ok |
 <!-- status:end -->
 
 ## Method
