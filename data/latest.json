@@ -45,7 +45,7 @@
         "175.45.176.0/22"
       ],
       "ipv6": [],
-      "query_time": "2026-12-17T00:00:00",
+      "query_time": "2026-12-18T00:00:00",
       "source": "country-resource-list",
       "status": "ok"
     },
@@ -99,210 +99,6 @@
   },
   "ct": {
     "certs": [
-      {
-        "common_name": "smtp.star-co.net.kp",
-        "entry_timestamp": null,
-        "id": 17552846,
-        "issuer": "C=IL, O=StartCom Ltd., OU=StartCom Certification Authority, CN=StartCom Class 1 DV Server CA",
-        "names": [
-          "smtp.star-co.net.kp"
-        ],
-        "not_after": "2017-04-29T06:13:08",
-        "not_before": "2016-04-29T06:13:08",
-        "serial": "2f2d348556356665721f6398eb4a79ae"
-      },
-      {
-        "common_name": "smtp.star-co.net.kp",
-        "entry_timestamp": null,
-        "id": 17552903,
-        "issuer": "C=IL, O=StartCom Ltd., OU=StartCom Certification Authority, CN=StartCom Class 1 DV Server CA",
-        "names": [
-          "smtp.star-co.net.kp"
-        ],
-        "not_after": "2017-04-29T05:58:27",
-        "not_before": "2016-04-29T05:58:27",
-        "serial": "1088cab487751071a03a1ed75224ce25"
-      },
-      {
-        "common_name": "www.portal.net.kp",
-        "entry_timestamp": null,
-        "id": 22972105,
-        "issuer": "C=IL, O=StartCom Ltd., OU=StartCom Certification Authority, CN=StartCom Class 1 DV Server CA",
-        "names": [
-          "www.portal.net.kp"
-        ],
-        "not_after": "2017-06-24T02:51:10",
-        "not_before": "2016-06-24T02:51:10",
-        "serial": "428766851cacec7d9165ab430d1a0bda"
-      },
-      {
-        "common_name": "portal.net.kp",
-        "entry_timestamp": null,
-        "id": 85218648,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "portal.net.kp"
-        ],
-        "not_after": "2017-05-07T06:29:00",
-        "not_before": "2017-02-06T06:29:00",
-        "serial": "034ef58c5775de3523db166b4b8677b459b8"
-      },
-      {
-        "common_name": "portal.net.kp",
-        "entry_timestamp": null,
-        "id": 85226230,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "portal.net.kp"
-        ],
-        "not_after": "2017-05-07T06:46:00",
-        "not_before": "2017-02-06T06:46:00",
-        "serial": "03960be121806f0c3260b6b56f59abcdd1aa"
-      },
-      {
-        "common_name": "webmail.star.net.kp",
-        "entry_timestamp": null,
-        "id": 136710416,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "webmail.star.net.kp"
-        ],
-        "not_after": "2017-08-10T06:47:00",
-        "not_before": "2017-05-12T06:47:00",
-        "serial": "03dd731542fd0e46bbc97ac17714d307c640"
-      },
-      {
-        "common_name": "portal.net.kp",
-        "entry_timestamp": null,
-        "id": 136715249,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "portal.net.kp"
-        ],
-        "not_after": "2017-08-10T07:04:00",
-        "not_before": "2017-05-12T07:04:00",
-        "serial": "03613516194efe2730a845b34833607b1433"
-      },
-      {
-        "common_name": "smtp.star.net.kp",
-        "entry_timestamp": null,
-        "id": 319692004,
-        "issuer": "C=IL, O=StartCom Ltd., OU=StartCom Certification Authority, CN=StartCom Class 1 DV Server CA",
-        "names": [
-          "smtp.star.net.kp"
-        ],
-        "not_after": "2017-02-04T06:48:33",
-        "not_before": "2016-02-04T06:48:33",
-        "serial": "6ae14d055799e68adb2a7873702283ca"
-      },
-      {
-        "common_name": "smtp.star-co.net.kp",
-        "entry_timestamp": null,
-        "id": 320219547,
-        "issuer": "C=IL, O=StartCom Ltd., OU=StartCom Certification Authority, CN=StartCom Class 1 DV Server CA",
-        "names": [
-          "smtp.star-co.net.kp"
-        ],
-        "not_after": "2017-04-29T05:58:27",
-        "not_before": "2016-04-29T05:58:27",
-        "serial": "1088cab487751071a03a1ed75224ce25"
-      },
-      {
-        "common_name": "portal.net.kp",
-        "entry_timestamp": null,
-        "id": 929010438,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "portal.net.kp"
-        ],
-        "not_after": "2019-02-06T07:47:26",
-        "not_before": "2018-11-08T07:47:26",
-        "serial": "03154884604bc4e35726ecdecf253dc534e0"
-      },
-      {
-        "common_name": "portal.net.kp",
-        "entry_timestamp": null,
-        "id": 929130491,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "portal.net.kp"
-        ],
-        "not_after": "2019-02-06T07:47:26",
-        "not_before": "2018-11-08T07:47:26",
-        "serial": "03154884604bc4e35726ecdecf253dc534e0"
-      },
-      {
-        "common_name": "sns.star.net.kp",
-        "entry_timestamp": null,
-        "id": 948281166,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "sns.star.net.kp"
-        ],
-        "not_after": "2019-02-13T08:39:10",
-        "not_before": "2018-11-15T08:39:10",
-        "serial": "03816a13961591651bc770393bfce706590d"
-      },
-      {
-        "common_name": "sns.star.net.kp",
-        "entry_timestamp": null,
-        "id": 948281333,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "sns.star.net.kp"
-        ],
-        "not_after": "2019-02-13T08:39:10",
-        "not_before": "2018-11-15T08:39:10",
-        "serial": "03816a13961591651bc770393bfce706590d"
-      },
-      {
-        "common_name": "sns.star.net.kp",
-        "entry_timestamp": null,
-        "id": 1165866197,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "sns.star.net.kp"
-        ],
-        "not_after": "2019-05-02T23:43:24",
-        "not_before": "2019-02-01T23:43:24",
-        "serial": "0345be3b6dcd46b700f4b1fdccc08cfb2019"
-      },
-      {
-        "common_name": "sns.star.net.kp",
-        "entry_timestamp": null,
-        "id": 1165867146,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "sns.star.net.kp"
-        ],
-        "not_after": "2019-05-02T23:43:24",
-        "not_before": "2019-02-01T23:43:24",
-        "serial": "0345be3b6dcd46b700f4b1fdccc08cfb2019"
-      },
-      {
-        "common_name": "portal.net.kp",
-        "entry_timestamp": null,
-        "id": 1165872376,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "portal.net.kp"
-        ],
-        "not_after": "2019-05-02T23:45:41",
-        "not_before": "2019-02-01T23:45:41",
-        "serial": "03c402bca6352f0d1509ff011f35c996ed16"
-      },
-      {
-        "common_name": "portal.net.kp",
-        "entry_timestamp": null,
-        "id": 1165874270,
-        "issuer": "C=US, O=Let's Encrypt, CN=Let's Encrypt Authority X3",
-        "names": [
-          "portal.net.kp"
-        ],
-        "not_after": "2019-05-02T23:45:41",
-        "not_before": "2019-02-01T23:45:41",
-        "serial": "03c402bca6352f0d1509ff011f35c996ed16"
-      },
       {
         "common_name": "kza.org.kp",
         "entry_timestamp": null,
@@ -474,32 +270,6 @@
         "serial": "0671ee793aabce071c20f726a59f3ab9e57d"
       },
       {
-        "common_name": "*.star.net.kp",
-        "entry_timestamp": null,
-        "id": 20256841115,
-        "issuer": "C=US, O=Let's Encrypt, CN=E6",
-        "names": [
-          "*.star.net.kp",
-          "star.net.kp"
-        ],
-        "not_after": "2025-11-09T01:47:39",
-        "not_before": "2025-08-11T01:47:40",
-        "serial": "0524d0aaca17eb6a0551deff7929c3a1efff"
-      },
-      {
-        "common_name": "*.star.net.kp",
-        "entry_timestamp": null,
-        "id": 20256841119,
-        "issuer": "C=US, O=Let's Encrypt, CN=E6",
-        "names": [
-          "*.star.net.kp",
-          "star.net.kp"
-        ],
-        "not_after": "2025-11-09T01:47:39",
-        "not_before": "2025-08-11T01:47:40",
-        "serial": "0524d0aaca17eb6a0551deff7929c3a1efff"
-      },
-      {
         "common_name": "kza.org.kp",
         "entry_timestamp": null,
         "id": 21190926956,
@@ -650,30 +420,6 @@
         "not_after": "2026-07-19T01:11:16",
         "not_before": "2026-04-20T01:11:17",
         "serial": "05b603e11cdf2e69a2c774c8f61416e4ee83"
-      },
-      {
-        "common_name": "smtp.star-co.net.kp",
-        "entry_timestamp": null,
-        "id": 26878575286,
-        "issuer": "C=US, O=Let's Encrypt, CN=YE1",
-        "names": [
-          "smtp.star-co.net.kp"
-        ],
-        "not_after": "2026-09-02T06:42:58",
-        "not_before": "2026-06-04T06:42:59",
-        "serial": "068a70f1df5748e00373fe945c6747d400cf"
-      },
-      {
-        "common_name": "smtp.star-co.net.kp",
-        "entry_timestamp": null,
-        "id": 26878583197,
-        "issuer": "C=US, O=Let's Encrypt, CN=YE1",
-        "names": [
-          "smtp.star-co.net.kp"
-        ],
-        "not_after": "2026-09-02T06:42:58",
-        "not_before": "2026-06-04T06:42:59",
-        "serial": "068a70f1df5748e00373fe945c6747d400cf"
       }
     ],
     "queries": {
@@ -686,8 +432,8 @@
         "status": "ok"
       },
       "%.edu.kp": {
-        "error": "HTTP 502",
-        "status": "error"
+        "rows": 0,
+        "status": "ok"
       },
       "%.gov.kp": {
         "rows": 0,
@@ -698,8 +444,8 @@
         "status": "ok"
       },
       "%.net.kp": {
-        "rows": 21,
-        "status": "ok"
+        "error": "HTTP 502",
+        "status": "error"
       },
       "%.org.kp": {
         "rows": 26,
@@ -744,10 +490,6 @@
       },
       "kp": {
         "records": {
-          "NS": [
-            "ns1.kptc.kp",
-            "ns2.kptc.kp"
-          ],
           "SOA": [
             "ns1.kptc.kp root.kptc.kp 2026102403 28800 86400 1209600 86400"
           ]
@@ -757,14 +499,11 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "MX"
+          "NS"
         ]
       },
       "kza.org.kp": {
         "records": {
-          "A": [
-            "175.45.176.91"
-          ],
           "NS": [
             "ns1.kza.org.kp",
             "ns2.kza.org.kp"
@@ -776,13 +515,16 @@
         ],
         "status": "NOERROR",
         "unanswered": [
+          "A",
+          "AAAA",
+          "MX",
           "SOA"
         ]
       },
       "naenara.com.kp": {
         "records": {
-          "A": [
-            "175.45.176.91"
+          "SOA": [
+            "ns1.naenara.com.kp root.naenara.com.kp 2012022310 28800 7200 1209600 3600"
           ]
         },
         "sources": [
@@ -790,8 +532,9 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "NS",
-          "SOA"
+          "A",
+          "MX",
+          "NS"
         ]
       },
       "ns1.kptc.kp": {
@@ -804,44 +547,39 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": []
+        "unanswered": [
+          "MX"
+        ]
       },
       "ns2.kptc.kp": {
+        "records": {
+          "A": [
+            "175.45.176.16"
+          ]
+        },
+        "sources": [
+          "seed"
+        ],
+        "status": "NOERROR",
+        "unanswered": [
+          "SOA"
+        ]
+      },
+      "portal.net.kp": {
         "records": {},
         "sources": [
           "seed"
         ],
         "status": "NOERROR",
         "unanswered": [
-          "A"
-        ]
-      },
-      "portal.net.kp": {
-        "records": {
-          "A": [
-            "175.45.178.170"
-          ],
-          "SOA": [
-            "ns1.portal.net.kp root.portal.net.kp 2012022301 28800 7200 1209600 3600"
-          ]
-        },
-        "sources": [
-          "ct",
-          "seed"
-        ],
-        "status": "NOERROR",
-        "unanswered": [
-          "AAAA",
+          "A",
           "MX",
-          "NS"
+          "NS",
+          "SOA"
         ]
       },
       "rodong.rep.kp": {
         "records": {
-          "A": [
-            "175.45.176.68",
-            "175.45.177.8"
-          ],
           "NS": [
             "ns1.rodong.rep.kp",
             "ns2.rodong.rep.kp"
@@ -854,37 +592,8 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": []
-      },
-      "smtp.star-co.net.kp": {
-        "records": {},
-        "sources": [
-          "ct"
-        ],
-        "status": "NOERROR",
         "unanswered": [
-          "NS",
-          "SOA"
-        ]
-      },
-      "smtp.star.net.kp": {
-        "records": {},
-        "sources": [
-          "ct"
-        ],
-        "status": "NXDOMAIN",
-        "unanswered": [
-          "AAAA"
-        ]
-      },
-      "sns.star.net.kp": {
-        "records": {},
-        "sources": [
-          "ct"
-        ],
-        "status": "NXDOMAIN",
-        "unanswered": [
-          "SOA"
+          "A"
         ]
       },
       "star-co.net.kp": {
@@ -903,7 +612,6 @@
           ]
         },
         "sources": [
-          "ct",
           "seed"
         ],
         "status": "NOERROR",
@@ -913,45 +621,20 @@
       },
       "star.net.kp": {
         "records": {
+          "NS": [
+            "ns1.star.net.kp",
+            "ns2.star.net.kp"
+          ],
           "SOA": [
             "ns1.star.net.kp root.star.net.kp 2026110317 28800 7200 1209600 3600"
           ]
         },
         "sources": [
-          "ct",
           "seed"
         ],
         "status": "NOERROR",
         "unanswered": [
-          "A",
           "AAAA",
-          "NS"
-        ]
-      },
-      "webmail.star.net.kp": {
-        "records": {},
-        "sources": [
-          "ct"
-        ],
-        "status": "NOERROR",
-        "unanswered": [
-          "A",
-          "AAAA",
-          "MX",
-          "SOA"
-        ]
-      },
-      "www.portal.net.kp": {
-        "records": {
-          "A": [
-            "175.45.178.170"
-          ]
-        },
-        "sources": [
-          "ct"
-        ],
-        "status": "NOERROR",
-        "unanswered": [
           "MX"
         ]
       }
@@ -962,14 +645,14 @@
     ],
     "status": "ok"
   },
-  "generated_at": "2026-12-19T09:08:51Z",
+  "generated_at": "2026-12-20T09:18:31Z",
   "schema": 1,
   "summary": {
     "asns": 1,
-    "certs": 47,
+    "certs": 26,
     "certs_unexpired": 0,
-    "domains": 15,
-    "domains_resolving": 7,
+    "domains": 10,
+    "domains_resolving": 3,
     "prefixes_announced": 4,
     "sources": {
       "bgp": "ok",
