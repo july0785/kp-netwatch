@@ -45,7 +45,7 @@
         "175.45.176.0/22"
       ],
       "ipv6": [],
-      "query_time": "2026-12-23T00:00:00",
+      "query_time": "2026-12-24T00:00:00",
       "source": "country-resource-list",
       "status": "ok"
     },
@@ -360,8 +360,8 @@
         "status": "error"
       },
       "%.com.kp": {
-        "rows": 0,
-        "status": "ok"
+        "error": "HTTP 502",
+        "status": "error"
       },
       "%.edu.kp": {
         "rows": 0,
@@ -372,7 +372,7 @@
         "status": "ok"
       },
       "%.law.kp": {
-        "error": "HTTP 404",
+        "error": "HTTP 502",
         "status": "error"
       },
       "%.net.kp": {
@@ -380,7 +380,7 @@
         "status": "ok"
       },
       "%.org.kp": {
-        "error": "HTTP 502",
+        "error": "HTTP 404",
         "status": "error"
       },
       "%.rep.kp": {
@@ -388,8 +388,8 @@
         "status": "ok"
       },
       "%.sca.kp": {
-        "error": "HTTP 404",
-        "status": "error"
+        "rows": 0,
+        "status": "ok"
       },
       "%.tra.kp": {
         "rows": 0,
@@ -457,11 +457,9 @@
       },
       "naenara.com.kp": {
         "records": {
-          "A": [
-            "175.45.176.91"
-          ],
-          "SOA": [
-            "ns1.naenara.com.kp root.naenara.com.kp 2012022310 28800 7200 1209600 3600"
+          "NS": [
+            "ns1.naenara.com.kp",
+            "ns2.naenara.com.kp"
           ]
         },
         "sources": [
@@ -469,21 +467,19 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "AAAA",
-          "NS"
+          "A",
+          "SOA"
         ]
       },
       "ns1.kptc.kp": {
-        "records": {
-          "A": [
-            "175.45.176.15"
-          ]
-        },
+        "records": {},
         "sources": [
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": []
+        "unanswered": [
+          "A"
+        ]
       },
       "ns2.kptc.kp": {
         "records": {
@@ -496,7 +492,7 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "SOA"
+          "MX"
         ]
       },
       "portal.net.kp": {
@@ -517,9 +513,7 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "AAAA"
-        ]
+        "unanswered": []
       },
       "rodong.rep.kp": {
         "records": {
@@ -539,9 +533,7 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "AAAA"
-        ]
+        "unanswered": []
       },
       "smtp.star-co.net.kp": {
         "records": {
@@ -553,17 +545,11 @@
           "ct"
         ],
         "status": "NOERROR",
-        "unanswered": []
+        "unanswered": [
+          "AAAA"
+        ]
       },
       "smtp.star.net.kp": {
-        "records": {},
-        "sources": [
-          "ct"
-        ],
-        "status": "NXDOMAIN",
-        "unanswered": []
-      },
-      "sns.star.net.kp": {
         "records": {},
         "sources": [
           "ct"
@@ -572,6 +558,14 @@
         "unanswered": [
           "AAAA"
         ]
+      },
+      "sns.star.net.kp": {
+        "records": {},
+        "sources": [
+          "ct"
+        ],
+        "status": "NXDOMAIN",
+        "unanswered": []
       },
       "star-co.net.kp": {
         "records": {
@@ -593,9 +587,7 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "A"
-        ]
+        "unanswered": []
       },
       "star.net.kp": {
         "records": {
@@ -612,7 +604,9 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": []
+        "unanswered": [
+          "A"
+        ]
       },
       "webmail.star.net.kp": {
         "records": {
@@ -625,7 +619,7 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "MX"
+          "AAAA"
         ]
       },
       "www.portal.net.kp": {
@@ -639,7 +633,9 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "MX"
+          "MX",
+          "NS",
+          "SOA"
         ]
       }
     },
@@ -649,14 +645,14 @@
     ],
     "status": "ok"
   },
-  "generated_at": "2026-12-25T10:25:45Z",
+  "generated_at": "2026-12-26T09:52:45Z",
   "schema": 1,
   "summary": {
     "asns": 1,
     "certs": 21,
     "certs_unexpired": 0,
     "domains": 15,
-    "domains_resolving": 10,
+    "domains_resolving": 8,
     "prefixes_announced": 4,
     "sources": {
       "bgp": "ok",
