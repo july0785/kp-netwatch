@@ -45,7 +45,7 @@
         "175.45.176.0/22"
       ],
       "ipv6": [],
-      "query_time": "2026-12-24T00:00:00",
+      "query_time": "2026-12-25T00:00:00",
       "source": "country-resource-list",
       "status": "ok"
     },
@@ -304,6 +304,176 @@
         "serial": "03c402bca6352f0d1509ff011f35c996ed16"
       },
       {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 19959911454,
+        "issuer": "C=US, O=Let's Encrypt, CN=E6",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-26T08:15:16",
+        "not_before": "2025-07-28T08:15:17",
+        "serial": "06376a500372b971dc996287d1d24591398d"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 19959911511,
+        "issuer": "C=US, O=Let's Encrypt, CN=E6",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-26T08:15:16",
+        "not_before": "2025-07-28T08:15:17",
+        "serial": "06376a500372b971dc996287d1d24591398d"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004249831,
+        "issuer": "C=US, O=Let's Encrypt, CN=E6",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:20:33",
+        "not_before": "2025-07-30T07:20:34",
+        "serial": "050521119047446ab0dacb0d4914239c4892"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004269840,
+        "issuer": "C=US, O=Let's Encrypt, CN=E6",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:20:33",
+        "not_before": "2025-07-30T07:20:34",
+        "serial": "050521119047446ab0dacb0d4914239c4892"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004274198,
+        "issuer": "C=US, O=Let's Encrypt, CN=E6",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:21:46",
+        "not_before": "2025-07-30T07:21:47",
+        "serial": "0637a0809ee1fbfdd7a66984b4021a38d15c"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004291435,
+        "issuer": "C=US, O=Let's Encrypt, CN=E6",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:21:46",
+        "not_before": "2025-07-30T07:21:47",
+        "serial": "0637a0809ee1fbfdd7a66984b4021a38d15c"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004487544,
+        "issuer": "C=US, O=Let's Encrypt, CN=E5",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:33:06",
+        "not_before": "2025-07-30T07:33:07",
+        "serial": "0636e006ea18db20b103956bf358d5835340"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004487557,
+        "issuer": "C=US, O=Let's Encrypt, CN=E5",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:33:06",
+        "not_before": "2025-07-30T07:33:07",
+        "serial": "0636e006ea18db20b103956bf358d5835340"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004520901,
+        "issuer": "C=US, O=Let's Encrypt, CN=E5",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:34:44",
+        "not_before": "2025-07-30T07:34:45",
+        "serial": "06865a15eb6692ac0339c8fc5205988a0b03"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004523922,
+        "issuer": "C=US, O=Let's Encrypt, CN=E5",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:34:44",
+        "not_before": "2025-07-30T07:34:45",
+        "serial": "06865a15eb6692ac0339c8fc5205988a0b03"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004572073,
+        "issuer": "C=US, O=Let's Encrypt, CN=E5",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:38:18",
+        "not_before": "2025-07-30T07:38:19",
+        "serial": "0594e43a3bd5c16fd54c1b46d07c6fb479b8"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20004589710,
+        "issuer": "C=US, O=Let's Encrypt, CN=E5",
+        "names": [
+          "kza.org.kp"
+        ],
+        "not_after": "2025-10-28T07:38:18",
+        "not_before": "2025-07-30T07:38:19",
+        "serial": "0594e43a3bd5c16fd54c1b46d07c6fb479b8"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20101566950,
+        "issuer": "C=US, O=Let's Encrypt, CN=E5",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2025-11-02T01:06:23",
+        "not_before": "2025-08-04T01:06:24",
+        "serial": "0671ee793aabce071c20f726a59f3ab9e57d"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 20101576215,
+        "issuer": "C=US, O=Let's Encrypt, CN=E5",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2025-11-02T01:06:23",
+        "not_before": "2025-08-04T01:06:24",
+        "serial": "0671ee793aabce071c20f726a59f3ab9e57d"
+      },
+      {
         "common_name": "*.star.net.kp",
         "entry_timestamp": null,
         "id": 20256841115,
@@ -328,6 +498,158 @@
         "not_after": "2025-11-09T01:47:39",
         "not_before": "2025-08-11T01:47:40",
         "serial": "0524d0aaca17eb6a0551deff7929c3a1efff"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 21190926956,
+        "issuer": "C=US, O=Let's Encrypt, CN=E7",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2025-12-21T01:13:01",
+        "not_before": "2025-09-22T01:13:02",
+        "serial": "0637454172046460b13bd6ac696fcbd61226"
+      },
+      {
+        "common_name": "kza.org.kp",
+        "entry_timestamp": null,
+        "id": 21190927832,
+        "issuer": "C=US, O=Let's Encrypt, CN=E7",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2025-12-21T01:13:01",
+        "not_before": "2025-09-22T01:13:02",
+        "serial": "0637454172046460b13bd6ac696fcbd61226"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 21191382453,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp"
+        ],
+        "not_after": "2025-12-21T01:44:33",
+        "not_before": "2025-09-22T01:44:34",
+        "serial": "055ed0b4ebb0434800716f12b38b3a5e25a8"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 21191382610,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp"
+        ],
+        "not_after": "2025-12-21T01:44:33",
+        "not_before": "2025-09-22T01:44:34",
+        "serial": "055ed0b4ebb0434800716f12b38b3a5e25a8"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 21191442450,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp"
+        ],
+        "not_after": "2025-12-21T01:48:44",
+        "not_before": "2025-09-22T01:48:45",
+        "serial": "060d03a666d767faabc6a1044aa49416a3da"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 21191444476,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp"
+        ],
+        "not_after": "2025-12-21T01:48:44",
+        "not_before": "2025-09-22T01:48:45",
+        "serial": "060d03a666d767faabc6a1044aa49416a3da"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 25518090189,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2026-07-13T08:05:26",
+        "not_before": "2026-04-14T08:05:27",
+        "serial": "06683198dcefc5f91b3d89a37f42f6c4ff80"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 25581525785,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2026-07-13T08:01:47",
+        "not_before": "2026-04-14T08:01:48",
+        "serial": "054c0fcf30ff2bd7e8e8529c91cfecf516d7"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 25606040481,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2026-07-13T08:01:47",
+        "not_before": "2026-04-14T08:01:48",
+        "serial": "054c0fcf30ff2bd7e8e8529c91cfecf516d7"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 25606146728,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2026-07-13T08:05:26",
+        "not_before": "2026-04-14T08:05:27",
+        "serial": "06683198dcefc5f91b3d89a37f42f6c4ff80"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 25694833162,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2026-07-19T01:11:16",
+        "not_before": "2026-04-20T01:11:17",
+        "serial": "05b603e11cdf2e69a2c774c8f61416e4ee83"
+      },
+      {
+        "common_name": "*.kza.org.kp",
+        "entry_timestamp": null,
+        "id": 25943817272,
+        "issuer": "C=US, O=Let's Encrypt, CN=E8",
+        "names": [
+          "*.kza.org.kp",
+          "kza.org.kp"
+        ],
+        "not_after": "2026-07-19T01:11:16",
+        "not_before": "2026-04-20T01:11:17",
+        "serial": "05b603e11cdf2e69a2c774c8f61416e4ee83"
       },
       {
         "common_name": "smtp.star-co.net.kp",
@@ -356,12 +678,12 @@
     ],
     "queries": {
       "%.aca.kp": {
-        "error": "HTTP 502",
-        "status": "error"
+        "rows": 0,
+        "status": "ok"
       },
       "%.com.kp": {
-        "error": "HTTP 502",
-        "status": "error"
+        "rows": 0,
+        "status": "ok"
       },
       "%.edu.kp": {
         "rows": 0,
@@ -372,16 +694,16 @@
         "status": "ok"
       },
       "%.law.kp": {
-        "error": "HTTP 502",
-        "status": "error"
+        "rows": 0,
+        "status": "ok"
       },
       "%.net.kp": {
         "rows": 21,
         "status": "ok"
       },
       "%.org.kp": {
-        "error": "HTTP 404",
-        "status": "error"
+        "rows": 26,
+        "status": "ok"
       },
       "%.rep.kp": {
         "rows": 0,
@@ -396,7 +718,7 @@
         "status": "ok"
       }
     },
-    "status": "partial"
+    "status": "ok"
   },
   "dns": {
     "domains": {
@@ -409,16 +731,15 @@
           "NS": [
             "ns1.kcna.kp",
             "ns2.kcna.kp"
-          ],
-          "SOA": [
-            "ns1.kcna.kp root.kcna.kp 2012022310 28800 7200 1209600 3600"
           ]
         },
         "sources": [
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": []
+        "unanswered": [
+          "SOA"
+        ]
       },
       "kp": {
         "records": {
@@ -438,9 +759,6 @@
       },
       "kza.org.kp": {
         "records": {
-          "A": [
-            "175.45.176.91"
-          ],
           "NS": [
             "ns1.kza.org.kp",
             "ns2.kza.org.kp"
@@ -450,16 +768,37 @@
           ]
         },
         "sources": [
+          "ct",
+          "seed"
+        ],
+        "status": "NOERROR",
+        "unanswered": [
+          "A"
+        ]
+      },
+      "naenara.com.kp": {
+        "records": {
+          "A": [
+            "175.45.176.91"
+          ],
+          "NS": [
+            "ns1.naenara.com.kp",
+            "ns2.naenara.com.kp"
+          ],
+          "SOA": [
+            "ns1.naenara.com.kp root.naenara.com.kp 2012022310 28800 7200 1209600 3600"
+          ]
+        },
+        "sources": [
           "seed"
         ],
         "status": "NOERROR",
         "unanswered": []
       },
-      "naenara.com.kp": {
+      "ns1.kptc.kp": {
         "records": {
-          "NS": [
-            "ns1.naenara.com.kp",
-            "ns2.naenara.com.kp"
+          "A": [
+            "175.45.176.15"
           ]
         },
         "sources": [
@@ -467,18 +806,7 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "A",
-          "SOA"
-        ]
-      },
-      "ns1.kptc.kp": {
-        "records": {},
-        "sources": [
-          "seed"
-        ],
-        "status": "NOERROR",
-        "unanswered": [
-          "A"
+          "NS"
         ]
       },
       "ns2.kptc.kp": {
@@ -492,17 +820,13 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "MX"
+          "NS"
         ]
       },
       "portal.net.kp": {
         "records": {
           "A": [
             "175.45.178.170"
-          ],
-          "NS": [
-            "ns1.portal.net.kp",
-            "ns2.portal.net.kp"
           ],
           "SOA": [
             "ns1.portal.net.kp root.portal.net.kp 2012022301 28800 7200 1209600 3600"
@@ -513,7 +837,10 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": []
+        "unanswered": [
+          "MX",
+          "NS"
+        ]
       },
       "rodong.rep.kp": {
         "records": {
@@ -545,9 +872,7 @@
           "ct"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "AAAA"
-        ]
+        "unanswered": []
       },
       "smtp.star.net.kp": {
         "records": {},
@@ -556,7 +881,7 @@
         ],
         "status": "NXDOMAIN",
         "unanswered": [
-          "AAAA"
+          "MX"
         ]
       },
       "sns.star.net.kp": {
@@ -587,16 +912,15 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": []
+        "unanswered": [
+          "A"
+        ]
       },
       "star.net.kp": {
         "records": {
           "NS": [
             "ns1.star.net.kp",
             "ns2.star.net.kp"
-          ],
-          "SOA": [
-            "ns1.star.net.kp root.star.net.kp 2026110317 28800 7200 1209600 3600"
           ]
         },
         "sources": [
@@ -605,7 +929,7 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "A"
+          "SOA"
         ]
       },
       "webmail.star.net.kp": {
@@ -619,7 +943,8 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "AAAA"
+          "AAAA",
+          "NS"
         ]
       },
       "www.portal.net.kp": {
@@ -633,9 +958,7 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "MX",
-          "NS",
-          "SOA"
+          "AAAA"
         ]
       }
     },
@@ -645,18 +968,18 @@
     ],
     "status": "ok"
   },
-  "generated_at": "2026-12-26T09:52:45Z",
+  "generated_at": "2026-12-27T10:13:00Z",
   "schema": 1,
   "summary": {
     "asns": 1,
-    "certs": 21,
+    "certs": 47,
     "certs_unexpired": 0,
     "domains": 15,
-    "domains_resolving": 8,
+    "domains_resolving": 9,
     "prefixes_announced": 4,
     "sources": {
       "bgp": "ok",
-      "ct": "partial",
+      "ct": "ok",
       "dns": "ok"
     }
   },
