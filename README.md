@@ -7,7 +7,7 @@ Almost nothing about this footprint changes often. According to [Wikipedia](http
 <!-- status:start -->
 | item | value |
 | --- | --- |
-| last run | 2027-01-01 10:59 UTC |
+| last run | 2027-01-02 10:17 UTC |
 | ASNs | 1 |
 | prefixes announced | 4 |
 | certificates in CT | 47 (0 unexpired) |

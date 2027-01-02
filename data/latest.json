@@ -45,7 +45,7 @@
         "175.45.176.0/22"
       ],
       "ipv6": [],
-      "query_time": "2026-12-30T00:00:00",
+      "query_time": "2026-12-31T00:00:00",
       "source": "country-resource-list",
       "status": "ok"
     },
@@ -756,18 +756,13 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "MX"
-        ]
+        "unanswered": []
       },
       "kza.org.kp": {
         "records": {
           "NS": [
             "ns1.kza.org.kp",
             "ns2.kza.org.kp"
-          ],
-          "SOA": [
-            "ns1.kza.org.kp root.kza.org.kp 2026102315 28800 7200 1209600 3600"
           ]
         },
         "sources": [
@@ -777,7 +772,8 @@
         "status": "NOERROR",
         "unanswered": [
           "A",
-          "MX"
+          "AAAA",
+          "SOA"
         ]
       },
       "naenara.com.kp": {
@@ -809,29 +805,26 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "AAAA",
-          "SOA"
-        ]
+        "unanswered": []
       },
       "ns2.kptc.kp": {
-        "records": {
-          "A": [
-            "175.45.176.16"
-          ]
-        },
+        "records": {},
         "sources": [
           "seed"
         ],
         "status": "NOERROR",
         "unanswered": [
-          "AAAA"
+          "A"
         ]
       },
       "portal.net.kp": {
         "records": {
           "A": [
             "175.45.178.170"
+          ],
+          "NS": [
+            "ns1.portal.net.kp",
+            "ns2.portal.net.kp"
           ],
           "SOA": [
             "ns1.portal.net.kp root.portal.net.kp 2012022301 28800 7200 1209600 3600"
@@ -842,12 +835,14 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "NS"
-        ]
+        "unanswered": []
       },
       "rodong.rep.kp": {
         "records": {
+          "A": [
+            "175.45.176.68",
+            "175.45.177.8"
+          ],
           "NS": [
             "ns1.rodong.rep.kp",
             "ns2.rodong.rep.kp"
@@ -860,9 +855,7 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "A"
-        ]
+        "unanswered": []
       },
       "smtp.star-co.net.kp": {
         "records": {
@@ -875,8 +868,7 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "AAAA",
-          "NS"
+          "MX"
         ]
       },
       "smtp.star.net.kp": {
@@ -886,7 +878,7 @@
         ],
         "status": "NXDOMAIN",
         "unanswered": [
-          "NS"
+          "MX"
         ]
       },
       "sns.star.net.kp": {
@@ -895,12 +887,7 @@
           "ct"
         ],
         "status": "NXDOMAIN",
-        "unanswered": [
-          "A",
-          "MX",
-          "NS",
-          "SOA"
-        ]
+        "unanswered": []
       },
       "star-co.net.kp": {
         "records": {
@@ -922,9 +909,7 @@
           "seed"
         ],
         "status": "NOERROR",
-        "unanswered": [
-          "A"
-        ]
+        "unanswered": []
       },
       "star.net.kp": {
         "records": {
@@ -942,21 +927,10 @@
         ],
         "status": "NOERROR",
         "unanswered": [
-          "AAAA",
-          "MX"
-        ]
-      },
-      "webmail.star.net.kp": {
-        "records": {},
-        "sources": [
-          "ct"
-        ],
-        "status": "NOERROR",
-        "unanswered": [
           "A"
         ]
       },
-      "www.portal.net.kp": {
+      "webmail.star.net.kp": {
         "records": {
           "A": [
             "175.45.178.170"
@@ -967,6 +941,16 @@
         ],
         "status": "NOERROR",
         "unanswered": []
+      },
+      "www.portal.net.kp": {
+        "records": {},
+        "sources": [
+          "ct"
+        ],
+        "status": "NOERROR",
+        "unanswered": [
+          "A"
+        ]
       }
     },
     "resolvers": [
@@ -975,7 +959,7 @@
     ],
     "status": "ok"
   },
-  "generated_at": "2027-01-01T10:59:06Z",
+  "generated_at": "2027-01-02T10:17:17Z",
   "schema": 1,
   "summary": {
     "asns": 1,
